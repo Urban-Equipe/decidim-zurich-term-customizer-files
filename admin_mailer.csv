@@ -639,7 +639,7 @@ id;locale;key;value
 30438;en;decidim.user_report_mailer.notify.greetings;"Greetings,<br/>%{organization_name}<br/><a href=""%{organization_url}"">%{organization_url}</a>"
 30439;de;decidim.user_report_mailer.notify.subject;Ein neuer Nutzer*in wurde in %{organization_name} gemeldet
 30440;en;decidim.user_report_mailer.notify.subject;A new user has been reported in %{organization_name}
-30441;de;decidim.user_update_mailer.notify.greetings;"Freundliche Grüsse,<br/>%{organization}<br/><a href=""%{organization_url}"">%{organization_url}</a>"
-30442;en;decidim.user_update_mailer.notify.greetings;"Greetings,<br/>%{organization}<br/><a href=""%{organization_url}"">%{organization_url}</a>"
+30441;de;decidim.user_update_mailer.notify.greetings;"Freundliche Grüsse,<br/>%{organization_name}<br/><a href=""%{organization_url}"">%{organization_url}</a>"
+30442;en;decidim.user_update_mailer.notify.greetings;"Greetings,<br/>%{organization_name}<br/><a href=""%{organization_url}"">%{organization_url}</a>"
 30443;de;devise.mailer.unlock_instructions.message;Ihr Konto wurde aufgrund einer übermässigen Anzahl fehlgeschlagener Anmeldeversuche gesperrt.
 30444;en;devise.mailer.unlock_instructions.message;Your account has been locked due to an excessive amount of unsuccessful log in attempts.
