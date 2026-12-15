@@ -3,9 +3,9 @@ id;locale;key;value
 <p>Zum Schutz Ihrer Privatsphäre, werden wir dieses Konto in <strong>%{days} Tagen</strong> automatisch löschen.</p>
 <p>Wenn Sie Ihr Konto behalten möchten, dann können sie sich vor Ablauf der Frist %{login_url} und Ihr Konto bleibt erhalten.<p>
 "
-33164;en;decidim.participants_account_mailer.inactivity_notification.body_html;"<p>Our records indicate you created a %{organization} account on <strong>%{date_account_creation}</strong> and have not been active since <strong>%{date_last_connection}</strong>.</p>
-<p>To protect your privacy, this account has been scheduled for automatic deletion in <strong>%{days} days</strong>.</p>
-<p>If you wish to keep your %{organization} account, simply %{login_url} before this time, and your account will be preserved.<p>
+33164;en;decidim.participants_account_mailer.inactivity_notification.body_html;"<p>Our records show that you created an account on %{organization_name} on <strong>%{date_account_creation}</strong> and have not been active since <strong>%{date_last_connection}</strong>.</p>
+<p>To protect your privacy, we will automatically delete this account in <strong>%{days} days</strong>.</p>
+<p>If you would like to keep your account, you can log in at %{login_url} before the deadline. Your account will then remain active.</p>
 "
 29811;de;decidim.budgets.vote_reminder_mailer.vote_reminder.email_outro;"Denken Sie daran, die Abstimmung vollständig abzuschliessen. Wählen Sie dazu den gewünschten Vorschlag oder die gewünschten Vorschläge aus, denen Sie Ihre Stimme geben möchten. Bestätigen Sie anschliessend Ihre Auswahl, indem Sie auf ""Abstimmen"" klicken."
 29812;en;decidim.budgets.vote_reminder_mailer.vote_reminder.email_outro;"Please remember to complete the vote. To vote, you must first select the proposal or proposals you want to vote on and then confirm your vote with the ""Vote"" button."
